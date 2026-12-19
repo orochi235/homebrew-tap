@@ -1,8 +1,8 @@
 class Alpo < Formula
   desc "Serve a library from its local checkout until a release carries what you need"
   homepage "https://github.com/orochi235/alpo"
-  url "https://registry.npmjs.org/@msb235/alpo/-/alpo-0.4.1.tgz"
-  sha256 "b867a78ccd38a61bf9d663d750442cd0ebe3d60089cb1f25002445a238085c8d"
+  url "https://registry.npmjs.org/@msb235/alpo/-/alpo-0.5.0.tgz"
+  sha256 "789eeecc495701bf4c71e50a4871ebcfc56a1b38189e04354486f8ff2c3314d6"
   license "MIT"
 
   depends_on "node"
